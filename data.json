@@ -1,10 +1,10 @@
 {
   "meta": {
     "year": 2026,
-    "week": 47,
-    "week_start": "2026-11-22",
-    "week_end": "2026-11-28",
-    "retrieved_at": "2026-12-01 08:08",
+    "week": 48,
+    "week_start": "2026-11-29",
+    "week_end": "2026-12-05",
+    "retrieved_at": "2026-12-07 07:58",
     "timezone": "Asia/Taipei",
     "forecast_method": "阻尼趨勢 Holt 法（對數尺度，最近 16 週，往後 4 週）的探索性預測，陰影為未校準的粗估區間，並非 TimesFM",
     "forecast_not_timesfm": true,
@@ -48,19 +48,19 @@
       "covid_deaths": "https://nidss.cdc.gov.tw/nndss/deadmap?id=19SC"
     }
   },
-  "headline": "流感較上週下降；COVID 較上週下降。",
+  "headline": "流感較上週持平；COVID 較上週下降。",
   "flu": {
-    "positives": 936,
-    "a": 912,
-    "b": 24,
+    "positives": 911,
+    "a": 884,
+    "b": 27,
     "untyped": 0,
-    "pct_vs_prior_2w_avg": -6.7,
-    "prior_week": 1002,
-    "trend_word": "下降",
-    "forecast_next_week_label": "第 48 週",
-    "forecast_next_week": 887,
-    "forecast_next_week_lo": 710,
-    "forecast_next_week_hi": 1108,
+    "pct_vs_prior_2w_avg": -6.5,
+    "prior_week": 945,
+    "trend_word": "持平",
+    "forecast_next_week_label": "第 49 週",
+    "forecast_next_week": 879,
+    "forecast_next_week_lo": 745,
+    "forecast_next_week_hi": 1037,
     "points": [
       {
         "year": 2026,
@@ -320,8 +320,8 @@
         "week": 44,
         "year_week": "202644",
         "label": "W44",
-        "observed": 1260,
-        "ma3": 1614.67,
+        "observed": 1261,
+        "ma3": 1615.0,
         "forecast": null,
         "forecast_lo": null,
         "forecast_hi": null
@@ -332,7 +332,7 @@
         "year_week": "202645",
         "label": "W45",
         "observed": 1005,
-        "ma3": 1280.0,
+        "ma3": 1280.33,
         "forecast": null,
         "forecast_lo": null,
         "forecast_hi": null
@@ -342,8 +342,8 @@
         "week": 46,
         "year_week": "202646",
         "label": "W46",
-        "observed": 1002,
-        "ma3": 1089.0,
+        "observed": 1004,
+        "ma3": 1090.0,
         "forecast": null,
         "forecast_lo": null,
         "forecast_hi": null
@@ -353,8 +353,8 @@
         "week": 47,
         "year_week": "202647",
         "label": "W47",
-        "observed": 936,
-        "ma3": 981.0,
+        "observed": 945,
+        "ma3": 984.67,
         "forecast": null,
         "forecast_lo": null,
         "forecast_hi": null
@@ -364,11 +364,11 @@
         "week": 48,
         "year_week": "202648",
         "label": "W48",
-        "observed": null,
-        "ma3": null,
-        "forecast": 887.1,
-        "forecast_lo": 710.0,
-        "forecast_hi": 1108.4
+        "observed": 911,
+        "ma3": 953.33,
+        "forecast": null,
+        "forecast_lo": null,
+        "forecast_hi": null
       },
       {
         "year": 2026,
@@ -377,9 +377,9 @@
         "label": "W49",
         "observed": null,
         "ma3": null,
-        "forecast": 850.5,
-        "forecast_lo": 620.7,
-        "forecast_hi": 1165.3
+        "forecast": 879.0,
+        "forecast_lo": 745.0,
+        "forecast_hi": 1037.1
       },
       {
         "year": 2026,
@@ -388,9 +388,9 @@
         "label": "W50",
         "observed": null,
         "ma3": null,
-        "forecast": 821.9,
-        "forecast_lo": 558.8,
-        "forecast_hi": 1208.7
+        "forecast": 854.9,
+        "forecast_lo": 676.6,
+        "forecast_hi": 1080.1
       },
       {
         "year": 2026,
@@ -399,22 +399,33 @@
         "label": "W51",
         "observed": null,
         "ma3": null,
-        "forecast": 799.4,
-        "forecast_lo": 512.0,
-        "forecast_hi": 1247.9
+        "forecast": 835.8,
+        "forecast_lo": 627.6,
+        "forecast_hi": 1113.0
+      },
+      {
+        "year": 2026,
+        "week": 52,
+        "year_week": "202652",
+        "label": "W52",
+        "observed": null,
+        "ma3": null,
+        "forecast": 820.6,
+        "forecast_lo": 589.4,
+        "forecast_hi": 1142.2
       }
     ]
   },
   "covid": {
-    "positives": 42,
-    "prior_week": 63,
-    "prior_week_number": 46,
-    "pct_vs_prior_2w_avg": -37.3,
+    "positives": 34,
+    "prior_week": 43,
+    "prior_week_number": 47,
+    "pct_vs_prior_2w_avg": -35.8,
     "trend_word": "下降",
-    "forecast_next_week_label": "第 48 週",
-    "forecast_next_week": 34,
-    "forecast_next_week_lo": 25,
-    "forecast_next_week_hi": 44,
+    "forecast_next_week_label": "第 49 週",
+    "forecast_next_week": 27,
+    "forecast_next_week_lo": 20,
+    "forecast_next_week_hi": 35,
     "points": [
       {
         "year": 2026,
@@ -707,8 +718,8 @@
         "week": 47,
         "year_week": "202647",
         "label": "W47",
-        "observed": 42,
-        "ma3": 58.67,
+        "observed": 43,
+        "ma3": 59.0,
         "forecast": null,
         "forecast_lo": null,
         "forecast_hi": null
@@ -718,11 +729,11 @@
         "week": 48,
         "year_week": "202648",
         "label": "W48",
-        "observed": null,
-        "ma3": null,
-        "forecast": 33.5,
-        "forecast_lo": 25.1,
-        "forecast_hi": 44.5
+        "observed": 34,
+        "ma3": 46.67,
+        "forecast": null,
+        "forecast_lo": null,
+        "forecast_hi": null
       },
       {
         "year": 2026,
@@ -731,9 +742,9 @@
         "label": "W49",
         "observed": null,
         "ma3": null,
-        "forecast": 26.1,
-        "forecast_lo": 17.3,
-        "forecast_hi": 39.1
+        "forecast": 26.6,
+        "forecast_lo": 20.0,
+        "forecast_hi": 35.3
       },
       {
         "year": 2026,
@@ -742,9 +753,9 @@
         "label": "W50",
         "observed": null,
         "ma3": null,
-        "forecast": 20.4,
-        "forecast_lo": 12.2,
-        "forecast_hi": 33.6
+        "forecast": 20.9,
+        "forecast_lo": 13.9,
+        "forecast_hi": 31.2
       },
       {
         "year": 2026,
@@ -753,71 +764,82 @@
         "label": "W51",
         "observed": null,
         "ma3": null,
-        "forecast": 16.0,
-        "forecast_lo": 8.8,
-        "forecast_hi": 28.5
+        "forecast": 16.4,
+        "forecast_lo": 9.9,
+        "forecast_hi": 27.0
+      },
+      {
+        "year": 2026,
+        "week": 52,
+        "year_week": "202652",
+        "label": "W52",
+        "observed": null,
+        "ma3": null,
+        "forecast": 12.9,
+        "forecast_lo": 7.1,
+        "forecast_hi": 23.1
       }
     ]
   },
   "visits": {
     "ili_oped": {
-      "count": 84805,
-      "pct_vs_prior_2w_avg": -2.8,
-      "prior_week": 86927,
-      "prior2_week": 87532
+      "count": 84241,
+      "pct_vs_prior_2w_avg": -3.7,
+      "prior_week": 87030,
+      "prior2_week": 87888
     },
     "ili_er": {
-      "count": 6730,
-      "pct_vs_prior_2w_avg": -6.6,
-      "prior_week": 6989,
-      "prior2_week": 7425
+      "count": 6367,
+      "pct_vs_prior_2w_avg": -9.9,
+      "prior_week": 7051,
+      "prior2_week": 7080
     },
     "covid_oped": {
-      "count": 1244,
-      "pct_vs_prior_2w_avg": -13.3,
-      "prior_week": 1410,
-      "prior2_week": 1460
+      "count": 1121,
+      "pct_vs_prior_2w_avg": -17.0,
+      "prior_week": 1278,
+      "prior2_week": 1422
     },
     "covid_er": {
-      "count": 74,
-      "pct_vs_prior_2w_avg": 12.1,
-      "prior_week": 58,
-      "prior2_week": 74
+      "count": 51,
+      "pct_vs_prior_2w_avg": -25.0,
+      "prior_week": 77,
+      "prior2_week": 59
     }
   },
   "covid_severe": {
-    "cases_by_onset_week": 3,
-    "deaths_by_death_week": 2
+    "cases_by_onset_week": 1,
+    "deaths_by_death_week": 0
   },
   "other": {
     "rsv": {
-      "count": 24,
-      "prior_week": 44,
-      "delta": -20,
-      "share_of_key_positives_pct": 2.1
+      "count": 45,
+      "prior_week": 26,
+      "delta": 19,
+      "share_of_key_positives_pct": 4.0
     },
     "adenovirus": {
-      "count": 29,
-      "prior_week": 36,
-      "delta": -7,
-      "share_of_key_positives_pct": 2.6
+      "count": 40,
+      "prior_week": 32,
+      "delta": 8,
+      "share_of_key_positives_pct": 3.6
     },
     "s_pneumoniae": {
-      "count": 87,
-      "prior_week": 92,
-      "delta": -5,
-      "share_of_key_positives_pct": 7.8
+      "count": 93,
+      "prior_week": 105,
+      "delta": -12,
+      "share_of_key_positives_pct": 8.3
     },
     "parainfluenza": {
       "count": 1,
-      "prior_week": 0,
-      "delta": 1,
+      "prior_week": 3,
+      "delta": -2,
       "share_of_key_positives_pct": 0.1
     },
     "denominator": {
       "key": "key_pathogen_positives",
       "label": "六項重點病原陽性檢體合計",
-      "value": 1119,
+      "value": 1124,
       "note": "LARS 未公布送驗總檢體數。佔比分母為同週六項重點病原（Influenza、SARS-CoV-2、RSV、Adeno、S. pneumoniae、Parainfluenza）陽性檢體合計。"
     }
   },
@@ -839,13 +861,13 @@
     },
     {
       "year": 2026,
-      "week": 47,
-      "label": "W47"
+      "week": 48,
+      "label": "W48"
     },
     {
       "year": 2026,
-      "week": 51,
-      "label": "W51"
+      "week": 52,
+      "label": "W52"
     }
   ]
 }
